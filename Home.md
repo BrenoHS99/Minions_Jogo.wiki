@@ -6,5 +6,5 @@ Jogo plataforma que você controla os três Minions principais (Kevin, Stuart e 
 
 ## Sumário
 
-
+- [Gameplay](https://github.com/BrenoHS99/Minions_Jogo/wiki/Gameplay)
 - [Personagens](https://github.com/BrenoHS99/Minions_Jogo/wiki/Personagens)
