@@ -12,7 +12,7 @@ O menu principal do jogo será um menu simples com poucos elementos para evitar 
 - **Botão de porta de saída:** Fecha o jogo.
 - **Botão de engrenagem:** Abre as configurações.
 
-# HUD Do Jogo
+# HUD do Jogo
 ## Esboço
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/69bd2e22-3184-488e-8624-c688ff71392c" />
 
