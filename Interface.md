@@ -1,6 +1,3 @@
-## Gameplay Principal
-O jogo será um jogo de plataforma 3D, na qual terão alguns inimigos para atrapalhar e alguns puzzles no meio para o jogador resolver e avançar.
-
 ## Menu do Jogo
 ### Esboço
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/11f265e2-4b60-47a5-b545-4cb377ad746d" />
