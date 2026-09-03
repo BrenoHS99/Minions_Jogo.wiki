@@ -1,4 +1,18 @@
 ## Gameplay Principal
 O jogo será um jogo de plataforma 3D, na qual terão alguns inimigos para atrapalhar e alguns puzzles no meio para o jogador resolver e avançar.
 
+## Menu do Jogo
+### Esboço
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/11f265e2-4b60-47a5-b545-4cb377ad746d" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/2a79f64d-fc76-4fa6-957d-2985b7f4b63d" />
+
+### Descrição
+O menu principal do jogo será um menu simples com poucos elementos para evitar a poluição visual. Comparando a primeira imagem com a segunda, é possível entender que os botões só aparecem se o jogador apertar qualquer botão para avançar, isso foi feito para que os botões não apareçam logo de cara quando o jogador abrir o jogo, também tendo uma tela vazia com apenas o fundo e o título do jogo antes do jogador apertar algum botão.
+
+
 ## Hud Do Jogo
+### Esboço
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/69bd2e22-3184-488e-8624-c688ff71392c" />
+
+### Descrição
+
