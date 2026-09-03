@@ -27,8 +27,12 @@ Essa interação irá ocorrer através dos botões propostos para o jogador inte
 - **Botão esquerdo do mouse:** Habilidade básica do personagem.
 - **Botão direito do mouse:** Habilidade especial do personagem.
 ## Colisões
+Serão utilizadas colisões em diversos momentos do jogo, como a detecção de inimigos nas hitboxes dos ataques, a ativação de eventos especiais, em projéteis, entre outros.
 ## Físicas
+Serão utilizadas físicas principalmente para puzzles, como empurrar caixas, porém pode ser utilizada para alguns outros elementos que atrapalham o jogador, como inimigos arremessando objetos.
 ## Junções
+As junções serão utilizadas nas portas de dentro do castelo, para fazer a mecânica de abrir uma porta de forma mais fácil.
 ## Raycast
+Raycast será utilizado para a habilidade especial de Stuart (pois não poderá ser utilizado através de paredes, portanto, o uso de um Raycast seria essencial), além de que poderá ser utilizado para detectar o chão abaixo também para fazer a mecânica de pulo mais facilmente.
 ## Iluminação
 ## Orientação a Objetos
