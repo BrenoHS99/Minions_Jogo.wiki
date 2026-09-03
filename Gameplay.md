@@ -11,7 +11,7 @@ Essa cena é apenas o tutorial do jogo, explicando como andar, correr, pular, us
 ## Castelo
 Essa cena é a subida dos minions pelo castelo para se encontrar com Scarlet, onde acontecerá uma Boss Fight contra ela.
 ## Boss Fight
-Essa cena é a batalha final contra a Scarlet Overkill, onde caso o jogador vença a batalha, ele é redirecionado para a cena História Final, caso contrário (e caso o jogador não tenha mais vidas), ele irá ser redirecionado para a cena de Créditos.
+Essa cena é a batalha final contra a Scarlet Overkill, onde o jogador deverá utilizar os 3 personagens em momentos específicos da batalha para poder vence-la. Caso o jogador vença a batalha, ele é redirecionado para a cena História Final, caso contrário (e caso o jogador não tenha mais vidas), ele irá ser redirecionado para a cena de Créditos.
 ## História Final
 Essa cena conta o final do filme da mesma forma que o resumo da história foi contado anteriormente, através de desenhos simples e narração dos minions.
 ## Créditos
@@ -19,4 +19,16 @@ Essa cena irá apenas mostrar os nomes das pessoas que criaram o jogo, na qual, 
 
 # Conceitos de Desenvolvimento de Jogos Aplicados
 ## Interação via teclado e mouse
-Essa interação
+Essa interação irá ocorrer através dos botões propostos para o jogador interagir com o jogo.
+- **WASD:** andar.
+- **Shift Esquerdo:** correr.
+- **Barra de espaço:** pular.
+- **1, 2 e 3:** Alternar entre os personagens.
+- **Botão esquerdo do mouse:** Habilidade básica do personagem.
+- **Botão direito do mouse:** Habilidade especial do personagem.
+## Colisões
+## Físicas
+## Junções
+## Raycast
+## Iluminação
+## Orientação a Objetos
