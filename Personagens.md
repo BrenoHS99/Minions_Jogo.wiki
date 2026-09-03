@@ -4,7 +4,7 @@ Cada personagem irá possuir habilidades únicas que ajudam o jogador a avançar
 
 ## Bob
 ### Habilidades
-- Ele pode ser utilizado como caixa para avançar por obstáculos que estão mais altos.
+- Ele pode passar por lugares que os outros minions não conseguem por ele ser pequeno.
 - **HABILIDADE DO EQUIPAMENTO:** Ele pode usar seus braços e pernas robóticos para se esticar, fazendo uma ponte ou para alcançar lugares altos
 
 
