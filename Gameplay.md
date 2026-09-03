@@ -35,4 +35,6 @@ As junções serão utilizadas nas portas de dentro do castelo, para fazer a mec
 ## Raycast
 Raycast será utilizado para a habilidade especial de Stuart (pois não poderá ser utilizado através de paredes, portanto, o uso de um Raycast seria essencial), além de que poderá ser utilizado para detectar o chão abaixo também para fazer a mecânica de pulo mais facilmente.
 ## Iluminação
+Será utilizada a iluminação em diversos momentos do jogo, como em lâmpadas, na arma de lava de Kevin, na hipnose de Stuart, na iluminação externa do Sol, em telas, entre outros.
 ## Orientação a Objetos
+Para a orientação a objetos, serão criadas classes para os minions (classe Player), classes para os inimigos (classe Enemy) e também classe para a Scarlet (classe Boss).
