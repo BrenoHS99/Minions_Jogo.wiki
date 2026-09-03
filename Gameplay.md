@@ -21,7 +21,7 @@ Essa cena é apenas o tutorial do jogo, explicando como andar, correr, pular, us
 ## Castelo
 Essa cena é a subida dos minions pelo castelo para se encontrar com Scarlet, onde acontecerá uma Boss Fight contra ela.
 ## Boss Fight
-Essa cena é a batalha final contra a Scarlet Overkill, onde o jogador deverá utilizar os 3 personagens em momentos específicos da batalha para poder vence-la. Caso o jogador vença a batalha, ele é redirecionado para a cena Desfecho, caso contrário (e caso o jogador não tenha mais vidas), ele irá ser redirecionado para a cena de Créditos.
+Essa cena é a batalha final contra a Scarlet Overkill, onde o jogador deverá utilizar os 3 personagens em momentos específicos da batalha para poder vence-la. Caso o jogador vença a batalha, ele é redirecionado para a cena Desfecho, caso contrário (e caso o jogador não tenha mais vidas), ele será redirecionado para a cena de Créditos.
 ## Desfecho
 Essa cena conta o final do filme da mesma forma que o resumo da história foi contado anteriormente, através de desenhos simples e narração dos minions.
 ## Créditos
