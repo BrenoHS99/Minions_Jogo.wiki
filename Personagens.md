@@ -34,4 +34,4 @@ A imagem demonstra como a habilidade funcionaria, hipnotizando o inimigo (funcio
 A imagem mostra uma comparação lado a lado entre um outro minion com o Kevin (o da direita) pulando simultaneamente.
 
 
-- ### **HABILIDADE DO EQUIPAMENTO:** Ele usa a sua arma de calor para derrotar inimigos e para avançar por puzzles.
+- ### **HABILIDADE DO EQUIPAMENTO:** Ele usa a sua arma de lava para derrotar inimigos e para avançar por puzzles.
