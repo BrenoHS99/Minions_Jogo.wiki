@@ -16,5 +16,5 @@ Cada personagem irá possuir habilidades únicas que ajudam o jogador a avançar
 
 ## Kevin
 ### Habilidades
-- É o principal, nesse caso, é o único que pode pular e correr pelo jogo, dessa forma todos os puzzles irão girar em torno desse personagem.
+- É o principal, nesse caso, é o único que pode correr pelo jogo, além de pular mais alto que os outros, dessa forma todos os puzzles irão girar em torno desse personagem.
 - **HABILIDADE DO EQUIPAMENTO:** Ele usa a sua arma de calor para derrotar inimigos e para avançar por puzzles.
