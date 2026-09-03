@@ -9,7 +9,7 @@ O jogador poderá adquirir pontos através de coletáveis e derrotando inimigos,
 O jogador possuirá 5 vidas inicialmente, caso perca as cinco será redirecionado para os créditos e depois para o menu principal.
 
 ## Barra de Vida
-O jogador possui uma barra de vida que indica o quanto de vida ele possui naquele momento, que diminui conforme o jogador tome dano. A barra de vida será diferente para cada um dos três minions, portanto, caso Stuart possua pouca vida, o jogador poderá trocar tanto para Kevin quanto para Bob para continuar de forma segura por possuírem pontos de vida maior.
+O jogador possui uma barra de vida que indica o quanto de vida ele possui naquele momento, que diminui conforme o jogador tome dano. A barra de vida será diferente para cada um dos três minions, portanto, caso Stuart possua pouca vida, o jogador poderá trocar tanto para Kevin quanto para Bob para continuar de forma segura por possuírem pontos de vida maior naquele momento.
 
 # Cenas
 ## Menu
