@@ -1,6 +1,16 @@
 # Gameplay Principal
 O jogo se baseia em fazer com que o jogador avance pelas salas do castelo até se encontrar com Scarlet e a derrotá-la, com diversos puzzles e inimigos no caminho para atrapalhar. No meio disso, o jogador poderá controlar Kevin, Bob e Stuart um de cada vez (sendo possível trocar entre eles através dos botões 1, 2 e 3), cada um possuindo habilidades únicas que podem ser usadas em momentos específicos tanto para puzzles quanto para combate (as habilidades deles podem ser vistas na página **[Personagens](https://github.com/BrenoHS99/Minions_Jogo/wiki/Personagens)**).
 
+# Sistemas
+## Pontos
+O jogador poderá adquirir pontos através de coletáveis e derrotando inimigos, indicado por um símbolo de banana na tela.
+
+## Vidas
+O jogador possuirá 5 vidas inicialmente, caso perca as cinco será redirecionado para os créditos e depois para o menu principal.
+
+## Barra de Vida
+O jogador possui uma barra de vida que indica o quanto de vida ele possui naquele momento, que diminui conforme o jogador tome dano. A barra de vida será diferente para cada um dos três minions, portanto, caso Stuart possua pouca vida, o jogador poderá trocar tanto para Kevin quanto para Bob para continuar de forma segura por possuírem pontos de vida maior.
+
 # Cenas
 ## Menu
 Essa cena é o menu do jogo, onde vai conter alguns botões como o de iniciar jogo, configurações e outros (mais informações na página **[Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface)**).
