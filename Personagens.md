@@ -1,6 +1,6 @@
 # Descrição
 
-Cada personagem irá possuir habilidades únicas que ajudam o jogador a avançar nas fases, as habilidades serão utilizadas tanto para derrotar inimigos quanto para avançar por obstáculos e puzzles. Além de suas habilidades padrão, eles também possuem as habilidades dos equipamentos que eles adquirem durante a história.
+Cada personagem irá possuir habilidades únicas que ajudam o jogador a avançar nas fases, as habilidades serão utilizadas tanto para derrotar inimigos quanto para avançar por obstáculos e puzzles. Além de suas habilidades padrão, eles também possuem as habilidades dos equipamentos que eles adquirem na história do filme.
 
 ## Bob
 ### Habilidades
