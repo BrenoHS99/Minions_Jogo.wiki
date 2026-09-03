@@ -17,7 +17,7 @@ O menu principal do jogo será um menu simples com poucos elementos para evitar 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/69bd2e22-3184-488e-8624-c688ff71392c" />
 
 ## Descrição
-A HUD do jogo apresenta elementos que auxiliam o jogador durante a gameplay, como o indicador de vidas.
+A HUD do jogo apresenta elementos que auxiliam o jogador durante a gameplay, como a barra de vida..
 
 ### Elementos da HUD
 - **Barra amarela no canto superior esquerdo:** Vida atual do personagem, é diferente para cada um dos 3 minions.
