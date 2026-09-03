@@ -9,7 +9,7 @@ Cada personagem irá possuir habilidades únicas que ajudam o jogador a avançar
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/ca835938-f342-4367-aed7-7787c6505fcd" /><br>
 Na imagem é possível observar que um espaço que um minion maior não consegue passar, o Bob consegue.
 
-- ### **HABILIDADE DO EQUIPAMENTO:** Ele pode usar seus braços e pernas robóticos para se esticar, alcançando lugares mais alto ou mais longe.
+- ### **HABILIDADE DO EQUIPAMENTO:** Ele pode usar seus braços e pernas robóticos para se esticar, alcançando lugares mais altos ou mais longes.
 
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/ae115aec-74d1-4949-b19e-a362f7607cb6" /><br>
 Na imagem é possível observar que Bob está utilizando seus braços para alcançar algo para poder se puxar, que está de fato muito alto.
