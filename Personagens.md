@@ -12,7 +12,7 @@ Na imagem é possível observar que um espaço que um minion maior não consegue
 - ### **HABILIDADE DO EQUIPAMENTO:** Ele pode usar seus braços e pernas robóticos para se esticar, alcançando lugares mais altos ou mais longes.
 
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/ae115aec-74d1-4949-b19e-a362f7607cb6" /><br>
-Na imagem é possível observar que Bob está utilizando seus braços para alcançar algo para poder se puxar, que está de fato muito alto.
+Na imagem é possível observar que Bob está utilizando seus braços para alcançar algo para poder se puxar.
 
 # Stuart
 ## Habilidades
