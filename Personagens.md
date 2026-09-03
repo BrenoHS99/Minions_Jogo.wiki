@@ -35,3 +35,6 @@ A imagem mostra uma comparação lado a lado entre um outro minion com o Kevin (
 
 
 - ### **HABILIDADE DO EQUIPAMENTO:** Ele usa a sua arma de lava para derrotar inimigos e para avançar por puzzles.
+
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/3120db88-78de-49a7-907a-5bfc54723028" /><br>
+Imagem de como é a arma de lava.
