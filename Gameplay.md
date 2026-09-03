@@ -15,13 +15,13 @@ O jogador possui uma barra de vida que indica o quanto de vida ele possui naquel
 ## Menu
 Essa cena é o menu do jogo, onde vai conter alguns botões como o de iniciar jogo, configurações e outros (mais informações na página **[Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface)**).
 ## História
-Essa cena é uma cena que mostra a história do filme dos minions até onde se passa o jogo de forma resumida, com alguns desenhos bem simples e com vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
+Essa cena é uma cena que mostra a história do filme dos minions até onde se passa o jogo de forma resumida, com alguns desenhos bem simples e com as vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
 ## Tutorial
 Essa cena é apenas o tutorial do jogo, explicando como andar, correr, pular, usar a habilidade normal, usar a habilidade especial, trocar de personagem, entre outras coisas.
 ## Castelo
 Essa cena é a subida dos minions pelo castelo para se encontrar com Scarlet, onde acontecerá uma Boss Fight contra ela.
 ## Boss Fight
-Essa cena é a batalha final contra a Scarlet Overkill, onde o jogador deverá utilizar os 3 personagens em momentos específicos da batalha para poder vence-la. Caso o jogador vença a batalha, ele é redirecionado para a cena História Final, caso contrário (e caso o jogador não tenha mais vidas), ele irá ser redirecionado para a cena de Créditos.
+Essa cena é a batalha final contra a Scarlet Overkill, onde o jogador deverá utilizar os 3 personagens em momentos específicos da batalha para poder vence-la. Caso o jogador vença a batalha, ele é redirecionado para a cena Desfecho, caso contrário (e caso o jogador não tenha mais vidas), ele irá ser redirecionado para a cena de Créditos.
 ## Desfecho
 Essa cena conta o final do filme da mesma forma que o resumo da história foi contado anteriormente, através de desenhos simples e narração dos minions.
 ## Créditos
@@ -45,6 +45,6 @@ As junções serão utilizadas nas portas de dentro do castelo, para fazer a mec
 ## Raycast
 Raycast será utilizado para a habilidade especial de Stuart (pois não poderá ser utilizado através de paredes, portanto, o uso de um Raycast seria essencial), além de que poderá ser utilizado para detectar o chão abaixo também para fazer a mecânica de pulo mais facilmente.
 ## Iluminação
-Será utilizada a iluminação em diversos momentos do jogo, como em lâmpadas, na arma de lava de Kevin, na hipnose de Stuart, na iluminação externa do Sol, em telas, entre outros.
+Será utilizada a iluminação em diversos momentos do jogo, como em lâmpadas (spot light), na arma de lava de Kevin (point light), na hipnose de Stuart (spot light), na iluminação externa do Sol (directional light), em telas (spot light), entre outros.
 ## Orientação a Objetos
 Para a orientação a objetos, serão criadas classes para os minions (classe Player), classes para os inimigos (classe Enemy) e também classe para a Scarlet (classe Boss).
