@@ -15,7 +15,7 @@ O jogador possui uma barra de vida que indica o quanto de vida ele possui naquel
 ## Menu
 Essa cena é o menu do jogo, onde vai conter alguns botões como o de iniciar jogo, configurações e outros (mais informações na página **[Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface)**).
 ## História
-Essa cena é uma cena que mostra a história do filme dos minions até onde se passa o jogo de forma resumida, com alguns desenhos bem simples e com as vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
+Essa cena mostra a história do filme dos minions até onde se passa o jogo de forma resumida, com alguns desenhos bem simples e com as vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
 ## Tutorial
 Essa cena é apenas o tutorial do jogo, explicando como andar, correr, pular, usar a habilidade normal, usar a habilidade especial, trocar de personagem, entre outras coisas.
 ## Castelo
