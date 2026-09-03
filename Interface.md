@@ -20,7 +20,7 @@ O menu principal do jogo será um menu simples com poucos elementos para evitar 
 A HUD do jogo apresenta elementos que auxiliam o jogador durante a gameplay, como a barra de vida.
 
 ### Elementos da HUD
-- **Barra amarela no canto superior esquerdo:** Vida atual do personagem, é diferente para cada um dos 3 minions.
+- **Barra amarela no canto superior esquerdo:** Vida atual do personagem.
 - **Indicador de banana:** A quantidade de pontos do jogador.
 - **Indicador com ícone de minion:** A quantidade de vidas do jogador.
 - **Bolinhas amarelas no canto inferior direito:** Personagem atual selecionado, os personagens não selecionados no momento ficam escondidos para fora da tela.
