@@ -3,14 +3,19 @@ O jogo se baseia em fazer com que o jogador avance pelas salas do castelo até s
 
 # Cenas
 ## Menu
-Essa cena é o menu do jogo, onde vai conter alguns botões como o de iniciar jogo, configurações e outros (mais informações na página **[Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface)**.
+Essa cena é o menu do jogo, onde vai conter alguns botões como o de iniciar jogo, configurações e outros (mais informações na página **[Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface)**).
 ## História
+Essa cena é uma cena que mostra a história do filme dos minions até onde se passa o jogo de forma resumida, com alguns desenhos bem simples e com vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
 ## Tutorial
 Essa cena é apenas o tutorial do jogo, explicando como andar, correr, pular, usar a habilidade normal, usar a habilidade especial, trocar de personagem, entre outras coisas.
 ## Castelo
-Essa cena é a subida dos minions pelo castelo para se encontrar com Scarlet,
+Essa cena é a subida dos minions pelo castelo para se encontrar com Scarlet, onde acontecerá uma Boss Fight contra ela.
 ## Boss Fight
+Essa cena é a batalha final contra a Scarlet Overkill, onde caso o jogador vença a batalha, ele é redirecionado para a cena História Final, caso contrário (e caso o jogador não tenha mais vidas), ele irá ser redirecionado para a cena de Créditos.
+## História Final
+Essa cena conta o final do filme da mesma forma que o resumo da história foi contado anteriormente, através de desenhos simples e narração dos minions.
 ## Créditos
+Essa cena irá apenas mostrar os nomes das pessoas que criaram o jogo, na qual, após ele, o jogador é redirecionado para o menu principal.
 
 # Conceitos de Desenvolvimento de Jogos Aplicados
 ## Interação via teclado e mouse
