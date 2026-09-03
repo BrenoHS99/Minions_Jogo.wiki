@@ -16,7 +16,7 @@ Na imagem é possível observar que Bob está utilizando seus braços para alcan
 
 # Stuart
 ## Habilidades
-- ### Ele usa a sua guitarra para bater nas coisas, servindo para avançar por puzzles ou para derrotar inimigos.
+- ### Ele usa o seu violão para bater nas coisas, servindo para avançar por puzzles ou para derrotar inimigos.
 - ### **HABILIDADE DO EQUIPAMENTO:** Usa a mente para poder controlar inimigos específicos para avançar por puzzles.
 
 
