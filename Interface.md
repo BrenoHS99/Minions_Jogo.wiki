@@ -4,7 +4,7 @@
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/2a79f64d-fc76-4fa6-957d-2985b7f4b63d" />
 
 ## Descrição
-O menu principal do jogo será um menu simples com poucos elementos para evitar a poluição visual. Comparando a primeira imagem com a segunda, é possível entender que os botões só aparecem se o jogador apertar qualquer botão para avançar, isso foi feito para que os botões não apareçam logo de cara quando o jogador abrir o jogo, também tendo uma tela vazia com apenas o fundo e o título do jogo antes do jogador apertar algum botão.
+O menu principal do jogo será um menu simples com poucos elementos para evitar a poluição visual. Comparando a primeira imagem com a segunda, é possível entender que os botões só aparecem se o jogador apertar qualquer botão para avançar, isso foi feito para que os botões não apareçam logo de cara quando o jogador abrir o jogo, também tendo uma tela vazia com apenas o fundo e o título do jogo antes que o jogador aperte algum botão.
 
 ### Elementos do menu
 - ***PLAY:*** Botão que inicia o jogo.
