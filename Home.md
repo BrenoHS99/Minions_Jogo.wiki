@@ -1,4 +1,4 @@
-# Minions - O Jogo
+# Minions: Scarlet's Wrath
 
 ## Descrição
 
