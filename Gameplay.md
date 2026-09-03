@@ -6,7 +6,7 @@ O jogo se baseia em fazer com que o jogador avance pelas salas do castelo até s
 O jogador poderá adquirir pontos através de coletáveis e derrotando inimigos, indicado por um símbolo de banana na tela.
 
 ## Vidas
-O jogador possuirá 5 vidas inicialmente, caso perca as cinco será redirecionado para os créditos e depois para o menu principal.
+O jogador possuirá 5 vidas inicialmente. Toda vez que o jogador perder uma vida, sem ter perdido todas as cinco ainda, o jogo irá voltar do último ponto de salvamento, porém, caso perca todas as cinco, o jogador será redirecionado para os créditos e depois para o menu principal para recomeçar o jogo do início.
 
 ## Barra de Vida
 O jogador possui uma barra de vida que indica o quanto de vida ele possui naquele momento, que diminui conforme o jogador tome dano. A barra de vida será diferente para cada um dos três minions, portanto, caso Stuart possua pouca vida, o jogador poderá trocar tanto para Kevin quanto para Bob para continuar de forma segura por possuírem pontos de vida maior naquele momento.
@@ -15,7 +15,7 @@ O jogador possui uma barra de vida que indica o quanto de vida ele possui naquel
 ## Menu
 Essa cena é o menu do jogo, onde vai conter alguns botões como o de iniciar jogo, configurações e outros (mais informações na página **[Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface)**).
 ## História
-Essa cena mostra a história do filme dos minions até onde se passa o jogo de forma resumida, com alguns desenhos bem simples e com as vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
+Essa cena mostra a história do filme dos minions até o momento do jogo de forma resumida, com alguns desenhos bem simples e com as vozes dos minions como se eles estivessem narrando a história (contendo legendas abaixo). Esse resumo passa antes de começar o jogo de verdade na cena Tutorial.
 ## Tutorial
 Essa cena é apenas o tutorial do jogo, explicando como andar, correr, pular, usar a habilidade normal, usar a habilidade especial, trocar de personagem, entre outras coisas.
 ## Castelo
