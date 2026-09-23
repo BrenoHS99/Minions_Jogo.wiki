@@ -1,6 +1,10 @@
+## Movimentação Básica
+
+O jogador pode se movimentar através dos botões WASD, além de poder pular com a barra de espaço e poder correr com o Shift esquerdo.
+
 ## Troca de personagens
 
-Ao pressionar os botões numéricos 1, 2 e 3, o jogador pode escolher entre Kevin, Bob e Stuart respectivamente, cada um possuindo habilidades únicas.
+Ao pressionar os botões numéricos 1, 2 e 3, o jogador pode escolher entre Kevin, Bob e Stuart respectivamente, cada um possuindo habilidades únicas, sendo possível ativá-las através do botão esquerdo do mouse.
 
 ## Habilidades dos Personagens
 ### Kevin
