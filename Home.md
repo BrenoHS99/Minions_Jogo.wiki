@@ -8,6 +8,7 @@ Jogo de aventura 3D com elementos de plataforma e combate na qual o jogador cont
 
 ## Jogo finalizado
 - [Interface](https://github.com/BrenoHS99/Minions_Jogo/wiki/Interface-Finalizada)
+- [Mecânicas](https://github.com/BrenoHS99/Minions_Jogo/wiki/Mec%C3%A2nicas)
 
 ## Protótipo
 - [Gameplay](https://github.com/BrenoHS99/Minions_Jogo/wiki/Gameplay)
