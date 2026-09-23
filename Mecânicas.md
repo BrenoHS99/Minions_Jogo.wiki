@@ -11,7 +11,7 @@ Kevin utiliza de sua arma de lava que atira um projétil para causar dano aos in
 ### Bob
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/26cc8f75-aacd-4d7c-85de-48a0e3e3c004" />
 
-Bob possui a habilidade de se impulsionar para frente, além de ser drasticamente mais rápido que os outros naturalmente.
+Bob possui a habilidade de se impulsionar para frente, além de ser muito mais rápido que os outros naturalmente.
 
 ### Stuart
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/3cc74b8b-7bee-457d-851f-2af90212f17f" />
