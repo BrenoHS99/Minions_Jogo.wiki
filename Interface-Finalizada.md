@@ -37,4 +37,6 @@ Uma tela que surge caso o jogador perca a sua última vida durante a fase, dando
 
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/3392af7e-2aae-465f-a3ad-f089da68e347" />
 
+### Descrição
+
 No canto superior esquerdo está uma barra que indica a vida atual do minion selecionado. Abaixo dela está localizado o indicador de vidas restantes do jogador.
