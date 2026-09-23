@@ -28,4 +28,4 @@ Corre igual o guarda de roupa vermelha porém possui os atributos maiores do que
 
 ### Descrição
 
-Possui apenas um desse no jogo inteiro, servindo como uma espécie de chefe que o jogador precisa enfrentar. Causa o mesmo dano que os guardas de roupa roxa, porém possui uma vida muito maior do que os outros guardas e uma velocidade muito maior que eles.
+Existe apenas um desse no jogo inteiro, servindo como uma espécie de chefe que o jogador precisa enfrentar no final da fase. Causa o mesmo dano que os guardas de roupa roxa, porém possui uma vida muito maior do que os outros guardas e uma velocidade muito maior que eles.
