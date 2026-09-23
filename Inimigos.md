@@ -4,7 +4,7 @@
 
 ### Descrição
 
-Possui vida, e dano baixo, e anda lentamente até o jogador para tentar causar dano ao chegar perto.
+Possui vida, e dano baixos, além de andar lentamente até o jogador para tentar causar dano ao chegar perto.
 
 ## Guarda de roupa Vermelha
 
